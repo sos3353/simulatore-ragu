@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulatore Ragù</title>
+
+  <!-- collegamento CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- SCHERMATA INPUT -->
+  <section id="schermata-input" class="screen">
+    <div class="card">
+      <h1>Simulatore Ragù 🍝</h1>
+
+      <p>Inserisci i grammi di ragù</p>
+
+      <input type="number" id="ragu" placeholder="Es. 2000">
+
+      <button onclick="calcola()">Calcola</button>
+    </div>
+  </section>
+
+  <!-- SCHERMATA RISULTATO -->
+  <section id="schermata-risultato" class="screen">
+    <div class="card">
+      <h1>Risultato</h1>
+
+      <div id="risultato"></div>
+
+      <button class="secondary" onclick="tornaIndietro()">Torna indietro</button>
+    </div>
+  </section>
+
+  <!-- collegamento JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
